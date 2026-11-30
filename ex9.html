@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html>
+<title>ex9 自介</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="ex9.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inconsolata">
+
+<style>
+body,html {
+  height:100%;
+  font-family:"Inconsolata",sans-serif;
+}
+
+.bgimg {
+  background-position:center;
+  background-size:cover;
+  background-image:url("pic2.jpg");
+  min-height:100%;
+}
+
+.menu {
+  display:none;
+}
+</style>
+
+<body>
+
+<!-- Navigation -->
+
+<div class="w3-top">
+  <nav class="w3-flex w3-padding w3-blue">
+
+<a href="#home"
+class="w3-button w3-blue"
+style="flex:1">
+首頁
+</a>
+
+<a href="#about"
+class="w3-button w3-blue"
+style="flex:1">
+關於我
+</a>
+
+<a href="#menu"
+class="w3-button w3-blue"
+style="flex:1">
+作品介紹
+</a>
+
+<a href="#where"
+class="w3-button w3-blue"
+style="flex:1">
+了解更多
+</a>
+
+  </nav>
+</div>
+
+<!-- Header -->
+
+<header class="bgimg w3-display-container w3-grayscale-min" id="home">
+
+  <div class="w3-display-bottomleft
+  w3-center w3-padding-large w3-hide-small">
+    <span class="w3-tag">圖片在台南孔廟拍攝</span>
+  </div>
+
+  <div class="w3-display-middle w3-center">
+    <span class="w3-text-white" style="font-size:90px">
+    我的<br>自介
+    </span>
+  </div>
+
+ </header>
+
+<!-- Page Content -->
+
+<div class="w3-white w3-large">
+
+<!-- About -->
+
+<section class="w3-container" id="about">
+
+  <div class="w3-content" style="max-width:700px">
+
+<h5 class="w3-center w3-padding-64">
+  <span class="w3-tag w3-wide">關於我</span>
+</h5>
+
+<p>
+我具備良好抗壓性，平時熱衷於聽K-pop 音樂與閱讀小說。
+</p>
+
+<div class="w3-panel w3-leftbar w3-light-grey">
+
+  <p>
+  <i>
+  平時最喜歡沉浸在小說與遊戲的世界裡。
+  </i>
+  </p>
+
+  <p>
+  看小說讓我能穿梭於不同的故事與世界觀，體驗多元的人生，玩遊戲則能帶給我沉浸式的互動樂趣與解鎖成就的快感。 
+  這兩項興趣不僅是我放鬆身心的方式，也激發了我豐富的想像力與專注力。
+  </p>
+
+</div>
+
+<img src="pic3.jpg"
+alt="Coffee Shop"
+style="width:100%;margin-top:16px">
+
+
+
+<p>
+BOYNEXTDOOR（韓文：보이넥스트도어，簡稱 BND）
+是韓國 HYBE 旗下 KOZ 娛樂於 2023 年 5 月 30 日推出的六人男子團體，由 ZICO 擔任總導演與主要製作人。
+</p>
+
+  </div>
+
+</section>
+
+<!-- Menu -->
+
+<section class="w3-container" id="menu">
+
+  <div class="w3-content" style="max-width:700px">
+
+<h5 class="w3-center w3-padding-48">
+  <span class="w3-tag w3-wide">作品介紹</span>
+</h5>
+
+<!-- Menu Tabs -->
+<div class="w3-flex w3-card w3-padding">
+
+  <a href="javascript:void(0)"
+  onclick="openMenu(event,'Eat')"
+  id="myLink"
+  class="tablink w3-center"
+  style="flex:1">
+  靜物
+  </a>
+
+  <a href="javascript:void(0)"
+  onclick="openMenu(event,'Drinks')"
+  class="tablink w3-center"
+  style="flex:1">
+  外拍
+  </a>
+
+</div>
+
+<!-- Eat -->
+<div id="Eat"
+class="w3-container menu w3-padding-48 w3-card">
+
+  <h5>香水</h5>
+  <p class="w3-text-grey">
+  聞不到但看的到
+  </p>
+
+  <br>
+
+<img src="pic1.jpg"width=100%><p>
+
+
+</div>
+
+<!-- Drinks -->
+<div id="Drinks"
+class="w3-container menu w3-padding-48 w3-card">
+
+  <h5>石頭</h5>
+  <p class="w3-text-grey">
+  平平無奇卻有歲月感
+  </p>
+
+  <br>
+  
+  <img src="pic5.jpg"width=100%><p>
+
+</div>
+
+
+  </div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="w3-container" id="where"
+style="padding-bottom:32px">
+
+  <div class="w3-content" style="max-width:700px">
+
+```
+<h5 class="w3-center w3-padding-48">
+  <span class="w3-tag w3-wide">
+  了解更多-安平劍獅
+  </span>
+</h5>
+
+<p>
+安平劍獅是臺南安平傳統民宅常見的「獅咬劍」辟邪物，多安置於門簷、照壁或門屏上，用來鎮宅、安家與祈福
+</p>
+
+<img src="pic4.jpg"
+alt="Map"
+style="width:100%">
+
+<p>
+<span class="w3-tag">FYI!</span>
+我們提供全方位攝影服務，並承辦各種規模的活動。
+</p>
+
+<p>
+<b>您可以預訂</b>拍攝、詢問，或直接給我們留言：
+</p>
+
+<form action="/action_page.php" target="_blank">
+
+  <p>
+  <input class="w3-input w3-padding-16 w3-border"
+  type="text"
+  placeholder="Name"
+  required
+  name="Name">
+  </p>
+
+  <p>
+  <input class="w3-input w3-padding-16 w3-border"
+  type="number"
+  placeholder="How many people"
+  required
+  name="People">
+  </p>
+
+  <p>
+  <input class="w3-input w3-padding-16 w3-border"
+  type="datetime-local"
+  required
+  name="date">
+  </p>
+
+  <p>
+  <input class="w3-input w3-padding-16 w3-border"
+  type="text"
+  placeholder="Message / Special requirements"
+  required
+  name="Message">
+  </p>
+
+  <p>
+  <button class="w3-button w3-black"
+  type="submit">
+  SEND MESSAGE
+  </button>
+  </p>
+
+</form>
+
+  </div>
+
+</section>
+
+</div>
+
+<!-- Footer -->
+
+<footer class="w3-center w3-light-grey w3-padding-48 w3-large">
+
+<p>
+Powered by
+<a href="https://www.w3schools.com/w3css/default.asp"
+title="W3.CSS"
+target="_blank"
+class="w3-hover-text-green">
+w3.css
+</a>
+</p>
+
+</footer>
+
+<script>
+function openMenu(evt,menuName) {
+  var i,x,tablinks;
+
+  x = document.getElementsByClassName("menu");
+
+  for (i = 0; i < x.length; i++) {
+    x[i].style.display = "none";
+  }
+
+  tablinks = document.getElementsByClassName("tablink");
+
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className =
+      tablinks[i].className.replace(" w3-dark-grey","");
+  }
+
+  document.getElementById(menuName).style.display = "block";
+  evt.currentTarget.className += " w3-dark-grey";
+}
+
+document.getElementById("myLink").click();
+</script>
+
+</body>
+</html>
